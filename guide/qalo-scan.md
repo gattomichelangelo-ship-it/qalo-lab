@@ -27,3 +27,10 @@ Con **Salva scansione** conservi foto, rilievo, contorni e zone.
 **Se sposti il proiettore anche di poco, rifai la scansione.**
 
 Le misure in metri sono facoltative.
+
+## Buono a sapersi
+
+- Su Windows e Linux esporta le foto HEIC dell'iPhone in JPEG prima di importarle.
+- Se un video non si apre, convertilo in MP4 H.264.
+- Su Linux tieni la scala dello schermo al 100%, così i pixel corrispondono a quelli del proiettore. Il tuo utente deve poter usare la camera.
+- Finora le prove sono state fatte con facciate simulate. Prima di un evento fai una scansione completa sul posto.

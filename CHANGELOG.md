@@ -21,6 +21,10 @@ Per Mac con chip Apple, Windows a 64 bit e, per la prima volta, Linux. Riunisce 
 - Avviso prima che scada il lettore Soloist
 - Solo per uso personale, con Spotify Premium e una chiave propria. Plug-in indipendente, non affiliato a Spotify
 
+**Plug-in QALO Scan 0.1.3**
+- Funziona anche su Linux
+- Al salvataggio aggiunge .zip se manca e chiede prima di sostituire un file
+
 **Menu Plug-in**
 - Nuova voce "Rimuovi un plug-in", che può cancellare anche impostazioni e accessi salvati
 - I plug-in si possono aggiornare e togliere anche mentre sono aperti

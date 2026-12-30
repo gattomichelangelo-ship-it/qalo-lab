@@ -37,7 +37,7 @@ Si scaricano a parte e si aggiungono dal menu **Plug-in > Installa un plug-in…
 
 | Plug-in | Che cosa aggiunge | Sistemi | Guida |
 |---|---|---|---|
-| [QALO Scan 0.1.2](../../releases/download/v0.3.5/QALO-Scan-0.1.2.qaloplugin) | Legge una facciata con camera e proiettore e passa le zone al video mapping | Mac, Windows<!--DA-CONFERMARE scan-linux--> | [Apri](guide/qalo-scan.md) |
+| [QALO Scan 0.1.3](../../releases/download/v0.3.5/QALO-Scan-0.1.3.qaloplugin) | Legge una facciata con camera e proiettore e passa le zone al video mapping | Mac, Windows, Linux | [Apri](guide/qalo-scan.md) |
 | [QALO Rete 0.1.1](../../releases/download/v0.3.5/QALO-Rete-0.1.1.qaloplugin) | Porta fra gli ingressi dal vivo i segnali [NDI®](https://ndi.video) della rete, con immagine e audio | Mac, Windows, Linux | [Apri](guide/qalo-rete.md) |
 | [QALO Spotify 0.1.1](../../releases/download/v0.3.5/QALO-Spotify-0.1.1.qaloplugin) | Trasforma i brani di Spotify in cue, solo per l'ascolto personale | Mac, Windows, Linux | [Apri](guide/spotify.md) |
 
