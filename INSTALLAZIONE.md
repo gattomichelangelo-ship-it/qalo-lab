@@ -31,7 +31,6 @@ Per togliere QALO usa **Impostazioni > App**, come per gli altri programmi.
 
 ## Linux
 
-<!--DA-CONFERMARE linux-installazione-->
 Serve un PC a 64 bit (x64) con Ubuntu 22.04 o più recente, Debian 12 o Linux Mint.
 
 1. Scarica il file .deb nella cartella Scaricati.
@@ -43,7 +42,10 @@ Serve un PC a 64 bit (x64) con Ubuntu 22.04 o più recente, Debian 12 o Linux Mi
 3. Apri **QALO Lab+** dal menu delle applicazioni.
 
 Per toglierlo scrivi `sudo apt remove qalo-lab`.
-<!--/DA-CONFERMARE-->
+
+Finestre e schermi fra gli ingressi dal vivo possono non comparire con Wayland. In quel caso esci e, nella schermata di accesso, scegli la sessione **Xorg**.
+
+La versione Linux è la prima: finora è stata provata su Ubuntu 24.04 in un ambiente virtuale, senza schede audio, proiettori, telecamere e Stream Deck veri. Prova il tuo impianto prima di usarla in uno spettacolo.
 
 ## Aggiornare dalla 0.3.2
 

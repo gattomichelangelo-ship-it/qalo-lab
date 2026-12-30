@@ -20,7 +20,7 @@ NDI® is a registered trademark of Vizrt NDI AB.
 Questo software usa codice di [FFmpeg](https://ffmpeg.org), distribuito con licenza LGPL versione 3. FFmpeg non è di Aloservice.
 
 - È la versione LGPL non modificata compilata da [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds) il 23 dicembre 2026 (tag `autobuild-2026-12-23-12-40`, pacchetti `win64-lgpl` e `linux64-lgpl`). Non contiene le parti GPL x264 e x265.
-- QALO Lab+ lo avvia come programma separato. Puoi sostituirlo con un'altra versione: nella cartella di installazione è `resources\ffmpeg.exe` su Windows e `resources/ffmpeg` su Linux<!--DA-CONFERMARE percorso-->.
+- QALO Lab+ lo avvia come programma separato. Puoi sostituirlo con un'altra versione: nella cartella di installazione è `resources\ffmpeg.exe` su Windows e `/opt/qalo-lab/resources/ffmpeg` su Linux.
 - **Sorgenti:** la cartella [sorgenti-ffmpeg](sorgenti-ffmpeg) contiene il codice di FFmpeg di quella versione e gli script con cui è stato compilato. Gli script indicano indirizzo e revisione esatta di ogni libreria inclusa.
 
 Sul Mac le conversioni usano gli strumenti di macOS e FFmpeg come programma separato non c'è.
