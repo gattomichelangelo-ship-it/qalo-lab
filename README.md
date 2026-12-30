@@ -60,7 +60,7 @@ Si scaricano a parte e si aggiungono dal menu **Plug-in > Installa un plug-in…
 
 | | Mac | Windows | Linux |
 |---|---|---|---|
-| **Serve** | Chip Apple (M1 o successivo), macOS 13 o più recente | Windows 10 o 11 a 64 bit | PC a 64 bit (x64) con Ubuntu 22.04 o più recente, Debian 12 o Linux Mint |
+| **Serve** | Chip Apple (M1 o successivo), macOS 13 o più recente | Windows 10 o 11 a 64 bit | PC a 64 bit (x64) con Ubuntu 22.04, Debian 12, Linux Mint 21 o versioni più recenti |
 | **File** | [QALO-Lab-0.3.5-Mac.dmg](../../releases/download/v0.3.5/QALO-Lab-0.3.5-Mac.dmg) | [QALO-Lab-0.3.5-Windows.zip](../../releases/download/v0.3.5/QALO-Lab-0.3.5-Windows.zip) | [QALO-Lab-0.3.5-Linux.deb](../../releases/download/v0.3.5/QALO-Lab-0.3.5-Linux.deb) |
 
 QALO Lab+ non ha ancora i certificati di Apple e Microsoft, quindi **al primo avvio Mac e Windows mostrano un avviso**. I passaggi per aprirlo e per controllare il file scaricato sono in [INSTALLAZIONE.md](INSTALLAZIONE.md).

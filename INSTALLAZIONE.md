@@ -31,10 +31,10 @@ Per togliere QALO usa **Impostazioni > App**, come per gli altri programmi.
 
 ## Linux
 
-Serve un PC a 64 bit (x64) con Ubuntu 22.04 o più recente, Debian 12 o Linux Mint.
+Serve un PC a 64 bit (x64) con Ubuntu 22.04, Debian 12, Linux Mint 21 o versioni più recenti.
 
-1. Scarica il file .deb nella cartella Scaricati.
-2. Apri il Terminale in quella cartella e scrivi:
+1. Scarica il file .deb, aprilo con un doppio clic e premi **Installa**.
+2. Se il doppio clic non funziona, apri il Terminale nella cartella del file e scrivi:
 
    ```
    sudo apt install ./QALO-Lab-0.3.5-Linux.deb
