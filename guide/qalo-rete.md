@@ -4,11 +4,12 @@ QALO Rete trova i segnali NDI® nella rete del computer e li mette fra gli ingre
 
 ## Installarlo
 
-Serve QALO Lab+ 0.3.5 o successivo.
+Serve QALO Lab+ 0.3.5 o successivo, su Mac con chip Apple, Windows a 64 bit o Linux x64.
 
 1. Nel menu **Plug-in** scegli **Installa un plug-in…** e seleziona il file di QALO Rete.
 2. Leggi le condizioni, spunta la casella e premi **Continua**.
 3. Se il Mac chiede di cercare dispositivi nella rete locale, consentilo. Se Windows chiede il permesso per il firewall, consentilo per la rete che usi.
+4. Su Linux serve Avahi, il servizio che cerca i dispositivi in rete. Spesso c'è già; su Ubuntu e Debian si installa con `sudo apt install avahi-daemon libavahi-client3`.
 
 ## Usarlo
 
@@ -35,7 +36,7 @@ La pausa ferma l'immagine e toglie l'audio. Se la sorgente si spegne, QALO avvis
 Per avere un segnale di prova usa gli strumenti gratuiti su [ndi.video/tools](https://ndi.video/tools).
 
 <!--DA-CONFERMARE prove-rete-->
-Finora QALO Rete è stato provato su Mac, con segnali creati sullo stesso computer. Prima di un evento provalo con i tuoi trasmettitori e la tua rete.
+Finora QALO Rete è stato provato su Mac e su Ubuntu 24.04 in una macchina virtuale, con segnali creati sullo stesso computer. Prima di un evento provalo con i tuoi trasmettitori e la tua rete.
 <!--/DA-CONFERMARE-->
 
 ---

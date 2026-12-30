@@ -7,7 +7,7 @@ Per Mac con chip Apple, Windows a 64 bit e, per la prima volta, Linux. Riunisce 
 **Linux**
 - Prima versione installabile, in un pacchetto .deb per PC a 64 bit
 
-**Segnali di rete, con il plug-in QALO Rete 0.1.0**
+**Segnali di rete, con il plug-in QALO Rete 0.1.1**
 - I segnali NDI® della rete compaiono fra gli ingressi dal vivo, con immagine e audio
 - Uscita audio, volume, sfumature e dissolvenze nella cue
 - Si usano anche sul video mapping, e le grafiche trasparenti restano trasparenti
@@ -76,3 +76,7 @@ Prima versione, non pubblicata qui.
 - Importazione dei progetti QLab
 - Esportazione in zip del progetto con tutti i file
 - Versione per Windows
+
+---
+
+NDI® is a registered trademark of Vizrt NDI AB. [ndi.video](https://ndi.video)
