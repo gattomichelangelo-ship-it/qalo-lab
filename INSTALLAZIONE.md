@@ -1,6 +1,6 @@
 # Installazione
 
-QALO Lab+ non ha ancora i certificati di Apple e Microsoft. Per questo al primo avvio compare un avviso, anche se il file è integro. Scarica il programma solo dalla pagina [Releases](../../releases) di questo progetto.
+QALO Lab+ non ha ancora i certificati di Apple e Microsoft. Per questo al primo avvio Mac e Windows mostrano un avviso, anche se il file è integro. Scarica il programma solo dalla pagina [Releases](../../releases) di questo progetto.
 
 ## Mac
 
@@ -15,6 +15,8 @@ Dalla volta dopo si apre normalmente.
 
 Per gli ingressi dal vivo il Mac chiede il permesso di usare la telecamera. Per finestre e schermi attiva QALO Lab+ in **Privacy e sicurezza > Registrazione schermo**, poi riapri il programma.
 
+Con il plug-in QALO Rete il Mac chiede anche di cercare dispositivi nella **rete locale**: consentilo.
+
 ## Windows
 
 Serve Windows 10 o 11 a 64 bit. Non serve la password di amministratore.
@@ -23,17 +25,49 @@ Serve Windows 10 o 11 a 64 bit. Non serve la password di amministratore.
 2. Se compare **PC protetto da Windows**, premi **Ulteriori informazioni** e poi **Esegui comunque**.
 3. Segui l'installazione, che dura circa un minuto.
 
-Per toglierlo usa **Impostazioni > App**, come per gli altri programmi.
+Con il plug-in QALO Rete Windows può chiedere il permesso per il firewall: consentilo per la rete che usi.
+
+Per togliere QALO usa **Impostazioni > App**, come per gli altri programmi.
+
+## Linux
+
+<!--DA-CONFERMARE linux-installazione-->
+Serve un PC a 64 bit (x64) con Ubuntu 22.04 o più recente, Debian 12 o Linux Mint.
+
+1. Scarica il file .deb nella cartella Scaricati.
+2. Apri il Terminale in quella cartella e scrivi:
+
+   ```
+   sudo apt install ./QALO-Lab-0.3.5-Linux.deb
+   ```
+3. Apri **QALO Lab+** dal menu delle applicazioni.
+
+Per toglierlo scrivi `sudo apt remove qalo-lab`.
+<!--/DA-CONFERMARE-->
+
+## Aggiornare dalla 0.3.2
+
+Chiudi QALO Lab+ e installa la versione nuova sopra quella vecchia. I progetti salvati restano dove sono. Prima di aggiornare a ridosso di uno spettacolo, tieni una copia del progetto con **Esporta zip con tutti i file**.
+
+## Plug-in
+
+1. Scarica il file `.qaloplugin` dalla pagina [Releases](../../releases). Non serve aprirlo.
+2. In QALO Lab+ apri il menu **Plug-in** e scegli **Installa un plug-in…**
+
+Le guide: [QALO Scan](guide/qalo-scan.md), [QALO Rete](guide/qalo-rete.md), [QALO Spotify](guide/spotify.md).
 
 ## Controllare il file scaricato (facoltativo)
 
 Il codice del tuo file deve essere uguale a quello in [SHA256SUMS.txt](SHA256SUMS.txt).
 
-- Mac, nel Terminale: `shasum -a 256 ~/Downloads/QALO-Lab-0.3.2-Mac.dmg`
-- Windows, in PowerShell: `Get-FileHash "$HOME\Downloads\QALO-Lab-0.3.2-Windows.zip"`
+- Mac, nel Terminale: `shasum -a 256 ~/Downloads/QALO-Lab-0.3.5-Mac.dmg`
+- Windows, in PowerShell: `Get-FileHash "$HOME\Downloads\QALO-Lab-0.3.5-Windows.zip"`
+- Linux, nel Terminale: `sha256sum ~/Scaricati/QALO-Lab-0.3.5-Linux.deb`
 
 ## Primi passi
 
 Trascina i file audio, video o immagini nella lista. **Spazio** = GO, **Esc** = ferma tutto.
 
 Per passare un progetto a un altro computer usa **Esporta zip con tutti i file**, estrai lo zip e apri il file .qalo.
+
+Il resto è nella [guida all'uso](guide/uso.md).

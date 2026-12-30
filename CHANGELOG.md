@@ -1,5 +1,40 @@
 # Changelog
 
+## 0.3.5 (30 dicembre 2026)
+
+Per Mac con chip Apple, Windows a 64 bit e, per la prima volta, Linux. Riunisce le novità delle versioni 0.3.3 e 0.3.4, che non sono state pubblicate qui.
+
+**Linux**
+- Prima versione installabile, in un pacchetto .deb per PC a 64 bit
+
+**Segnali di rete, con il plug-in QALO Rete 0.1.0**
+- I segnali NDI® della rete compaiono fra gli ingressi dal vivo, con immagine e audio
+- Uscita audio, volume, sfumature e dissolvenze nella cue
+- Si usano anche sul video mapping, e le grafiche trasparenti restano trasparenti
+- Qualità ridotta per le reti lente
+- Se la sorgente si spegne, QALO avvisa e la riprende da solo quando torna
+
+**Brani in streaming, con il plug-in QALO Spotify 0.1.0**
+- Il link di un brano, un album o una playlist diventa una cue per ogni brano
+- Righe viola con la scritta STREAMING e avviso che serve internet
+- Solo play, pausa e stop; un brano si può sostituire con un file, se vuoi
+- Avviso prima che scada il lettore Soloist
+- Solo per uso personale, con Spotify Premium e una chiave propria. Plug-in indipendente, non affiliato a Spotify
+
+**Menu Plug-in**
+- Nuova voce "Rimuovi un plug-in", che può cancellare anche impostazioni e accessi salvati
+- I plug-in si possono aggiornare e togliere anche mentre sono aperti
+- Aprendo un progetto, QALO avvisa se manca un plug-in che serve
+
+**Video mapping**
+- I nomi delle zone non si sovrappongono più
+- Ogni maschera si carica una volta sola
+- Un disco di rete fermo non blocca più le altre maschere
+
+**Correzioni**
+- I pulsanti in alto stanno su una riga sola
+- Il programma si chiude in pochi secondi anche con il computer molto carico
+
 ## 0.3.2 (29 dicembre 2026)
 
 Per Mac con chip Apple e Windows a 64 bit. Riunisce tutte le novità rispetto alla 0.2.
@@ -27,10 +62,6 @@ Per Mac con chip Apple e Windows a 64 bit. Riunisce tutte le novità rispetto al
 - Regolazione di luminosità e camera prima della scansione
 - Riconosce zone come portone e finestre e le passa al mapping
 - Facciata simulata per provarlo senza attrezzatura
-
-## In arrivo
-
-- Rimozione dei plug-in dal menu
 
 ## 0.2 (23 dicembre 2026)
 
