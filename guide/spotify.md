@@ -4,6 +4,8 @@ Con questo plug-in i brani di Spotify diventano cue nella scaletta di QALO Lab+,
 
 È un plug-in indipendente: non è un prodotto di Spotify, non è affiliato a Spotify e non ne ha l'approvazione.
 
+[▶ Guarda il video](../../../releases/download/v0.3.5/QALO-Spotify-video.mp4) (1:11, brani inventati)
+
 ## Prima di iniziare: le condizioni
 
 - **Solo uso personale e non commerciale.** Le [regole di Spotify](https://developer.spotify.com/policy) non permettono di suonare i brani in pubblico, quindi nemmeno prima, durante o dopo uno spettacolo. Per il pubblico usa brani di cui hai i diritti.

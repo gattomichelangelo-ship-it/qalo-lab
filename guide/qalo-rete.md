@@ -2,6 +2,8 @@
 
 QALO Rete trova i segnali NDI® nella rete del computer e li mette fra gli ingressi dal vivo di QALO Lab+, con immagine e audio. NDI® è una tecnologia di [Vizrt NDI AB](https://ndi.video).
 
+[▶ Guarda il video](../../../releases/download/v0.3.5/QALO-Rete-video.mp4) (1:12, immagini simulate)
+
 ## Installarlo
 
 Serve QALO Lab+ 0.3.5 o successivo, su Mac con chip Apple, Windows a 64 bit o Linux x64.

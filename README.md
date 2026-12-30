@@ -45,7 +45,9 @@ Si scaricano a parte e si aggiungono dal menu **Plug-in > Installa un plug-in…
 
 *QALO Scan su una facciata simulata.*
 
-**QALO Spotify non è per gli spettacoli.** Le regole di Spotify permettono solo l'uso personale: niente pubblico, niente mix, niente sincronia con video. Servono Spotify Premium, una chiave personale e il lettore Soloist, che ognuno scarica da Spotify. È un plug-in indipendente, non affiliato a Spotify. [Guarda il video](../../releases/download/v0.3.5/QALO-Spotify-video.mp4).
+**Video:** [QALO Rete](../../releases/download/v0.3.5/QALO-Rete-video.mp4) (1:12, immagini simulate) e [QALO Spotify](../../releases/download/v0.3.5/QALO-Spotify-video.mp4) (1:11, brani inventati).
+
+**QALO Spotify non è per gli spettacoli.** Le regole di Spotify permettono solo l'uso personale: niente pubblico, niente mix, niente sincronia con video. Servono Spotify Premium, una chiave personale e il lettore Soloist, che ognuno scarica da Spotify. È un plug-in indipendente, non affiliato a Spotify.
 
 ## Guide
 
