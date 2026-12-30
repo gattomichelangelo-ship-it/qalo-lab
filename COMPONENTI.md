@@ -15,6 +15,6 @@ Questo software usa codice di [FFmpeg](https://ffmpeg.org), distribuito con lice
 
 - `ffmpeg.exe` è la versione LGPL non modificata compilata da [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds) il 23 dicembre 2026. Non contiene le parti GPL x264 e x265.
 - QALO Lab+ lo avvia come programma separato. Puoi sostituirlo con un'altra versione: è in `resources\ffmpeg.exe`, nella cartella di installazione.
-- **Sorgenti:** il file `FFmpeg-sorgenti.zip`, nella stessa Release, contiene il codice di FFmpeg di quella versione e gli script con cui è stato compilato. Gli script indicano indirizzo e revisione esatta di ogni libreria inclusa.
+- **Sorgenti:** la cartella [sorgenti-ffmpeg](sorgenti-ffmpeg) contiene il codice di FFmpeg di quella versione e gli script con cui è stato compilato. Gli script indicano indirizzo e revisione esatta di ogni libreria inclusa.
 
 Sul Mac le conversioni usano gli strumenti di macOS e `ffmpeg.exe` non c'è.

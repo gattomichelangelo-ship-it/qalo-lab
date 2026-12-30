@@ -19,7 +19,7 @@ Per gli ingressi dal vivo il Mac chiede il permesso di usare la telecamera. Per 
 
 Serve Windows 10 o 11 a 64 bit. Non serve la password di amministratore.
 
-1. Apri il file .exe.
+1. Estrai lo zip e apri il file .exe che contiene.
 2. Se compare **PC protetto da Windows**, premi **Ulteriori informazioni** e poi **Esegui comunque**.
 3. Segui l'installazione, che dura circa un minuto.
 
@@ -27,10 +27,10 @@ Per toglierlo usa **Impostazioni > App**, come per gli altri programmi.
 
 ## Controllare il file scaricato (facoltativo)
 
-Il codice del tuo file deve essere uguale a quello in **SHA256SUMS.txt**, nella stessa Release.
+Il codice del tuo file deve essere uguale a quello in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 - Mac, nel Terminale: `shasum -a 256 ~/Downloads/QALO-Lab-0.3.2-Mac.dmg`
-- Windows, in PowerShell: `Get-FileHash "$HOME\Downloads\QALO-Lab-0.3.2-Windows.exe"`
+- Windows, in PowerShell: `Get-FileHash "$HOME\Downloads\QALO-Lab-0.3.2-Windows.zip"`
 
 ## Primi passi
 

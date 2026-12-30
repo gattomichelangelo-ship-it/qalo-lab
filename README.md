@@ -5,7 +5,7 @@ Per Mac con chip Apple e per Windows. In italiano, gratuito.</p>
 
 <p align="center">
 <a href="../../releases/download/v0.3.2/QALO-Lab-0.3.2-Mac.dmg"><b>⬇ Scarica per Mac (.dmg)</b></a> &nbsp;·&nbsp;
-<a href="../../releases/download/v0.3.2/QALO-Lab-0.3.2-Windows.exe"><b>⬇ Scarica per Windows (.exe)</b></a> &nbsp;·&nbsp;
+<a href="../../releases/download/v0.3.2/QALO-Lab-0.3.2-Windows.zip"><b>⬇ Scarica per Windows (.zip)</b></a> &nbsp;·&nbsp;
 <a href="../../releases/download/v0.3.2/QALO-Lab-0.3-novita.mp4"><b>▶ Guarda il video</b></a>
 </p>
 
@@ -48,7 +48,7 @@ Un plug-in ha pieno accesso al computer: installa solo quelli di cui ti fidi.
 | | Mac | Windows |
 |---|---|---|
 | **Serve** | Chip Apple (M1 o successivo), macOS 13 o più recente | Windows 10 o 11 a 64 bit |
-| **File** | [QALO-Lab-0.3.2-Mac.dmg](../../releases/download/v0.3.2/QALO-Lab-0.3.2-Mac.dmg) | [QALO-Lab-0.3.2-Windows.exe](../../releases/download/v0.3.2/QALO-Lab-0.3.2-Windows.exe) |
+| **File** | [QALO-Lab-0.3.2-Mac.dmg](../../releases/download/v0.3.2/QALO-Lab-0.3.2-Mac.dmg) | [QALO-Lab-0.3.2-Windows.zip](../../releases/download/v0.3.2/QALO-Lab-0.3.2-Windows.zip) |
 
 QALO Lab+ non ha ancora i certificati di Apple e Microsoft, quindi **al primo avvio il computer mostra un avviso**. I passaggi per aprirlo e per controllare il file scaricato sono in [INSTALLAZIONE.md](INSTALLAZIONE.md).
 

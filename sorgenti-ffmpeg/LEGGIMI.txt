@@ -1,0 +1,8 @@
+Sorgenti del file ffmpeg.exe distribuito con QALO Lab+ 0.3.2 per Windows
+(versione N-130592-g2f9b44c128-20261223, licenza LGPL 3).
+
+FFmpeg-2f9b44c128.tar.gz           codice di FFmpeg, commit 2f9b44c128
+BtbN-FFmpeg-Builds-ffcad35.tar.gz  script di compilazione, commit ffcad35d070bd4931eca7d11357d5bf17a106f5a
+                                   (tag autobuild-2026-12-23-12-40), variante win64-lgpl
+
+La cartella scripts.d degli script indica indirizzo e revisione di ogni libreria inclusa.
