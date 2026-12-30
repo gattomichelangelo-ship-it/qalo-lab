@@ -14,7 +14,7 @@ Per Mac con chip Apple, Windows a 64 bit e, per la prima volta, Linux. Riunisce 
 - Qualità ridotta per le reti lente
 - Se la sorgente si spegne, QALO avvisa e la riprende da solo quando torna
 
-**Brani in streaming, con il plug-in QALO Spotify 0.1.0**
+**Brani in streaming, con il plug-in QALO Spotify 0.1.1**
 - Il link di un brano, un album o una playlist diventa una cue per ogni brano
 - Righe viola con la scritta STREAMING e avviso che serve internet
 - Solo play, pausa e stop; un brano si può sostituire con un file, se vuoi

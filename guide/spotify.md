@@ -18,14 +18,17 @@ Il plug-in chiede di accettare queste condizioni al primo avvio.
 ## Che cosa serve
 
 - QALO Lab+ 0.3.5 o successivo
-- Mac con chip Apple e macOS 13 o più recente, oppure PC Windows a 64 bit con processore Intel o AMD (non ARM). Il plug-in non è disponibile per Linux
+- Uno di questi computer:
+  - Mac con chip Apple e macOS 13 o più recente
+  - PC Windows a 64 bit con processore Intel o AMD (non ARM)
+  - PC Linux x86_64 con PipeWire o PulseAudio. Su Linux il plug-in non è ancora stato provato con Spotify vero
 - Spotify Premium
 - **Soloist**, il lettore gratuito di Spotify. Non è incluso in QALO: ognuno lo scarica dal sito di Spotify
 
 ## Preparazione
 
 1. Nel menu **Plug-in** scegli **Installa un plug-in…** e seleziona il file di QALO Spotify. Leggi e accetta le condizioni.
-2. **Scarica Soloist.** Premi **Apri la pagina di Spotify** e scarica la versione per il tuo computer. Non aprire il file: torna in QALO e premi **Scegli il file…**
+2. **Scarica Soloist.** Premi **Apri la pagina di Spotify** e scarica la versione per il tuo computer (su Linux "x86_64 Linux"). Non aprire il file: torna in QALO e premi **Scegli il file…**
 3. **Crea la chiave.** Premi **Crea la chiave**, accedi con il tuo account Premium, genera la chiave e incollala in QALO.
 4. **Abbina QALO.** Apri l'app Spotify su un telefono o computer nella stessa rete e fai partire un brano. Nell'elenco dei dispositivi scegli **QALO Lab+**. Di solito si fa una volta sola.
 

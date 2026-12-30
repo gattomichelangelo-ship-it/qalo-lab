@@ -41,7 +41,7 @@ Si scaricano a parte e si aggiungono dal menu **Plug-in > Installa un plug-in…
 |---|---|---|---|
 | [QALO Scan 0.1.2](../../releases/download/v0.3.5/QALO-Scan-0.1.2.qaloplugin) | Legge una facciata con camera e proiettore e passa le zone al video mapping | Mac, Windows<!--DA-CONFERMARE scan-linux--> | [Apri](guide/qalo-scan.md) |
 | [QALO Rete 0.1.1](../../releases/download/v0.3.5/QALO-Rete-0.1.1.qaloplugin) | Porta fra gli ingressi dal vivo i segnali [NDI®](https://ndi.video) della rete, con immagine e audio | Mac, Windows, Linux | [Apri](guide/qalo-rete.md) |
-| [QALO Spotify 0.1.0](../../releases/download/v0.3.5/QALO-Spotify-0.1.0.qaloplugin) | Trasforma i brani di Spotify in cue, solo per l'ascolto personale | Mac, Windows | [Apri](guide/spotify.md) |
+| [QALO Spotify 0.1.1](../../releases/download/v0.3.5/QALO-Spotify-0.1.1.qaloplugin) | Trasforma i brani di Spotify in cue, solo per l'ascolto personale | Mac, Windows, Linux | [Apri](guide/spotify.md) |
 
 ![QALO Scan su una facciata simulata](immagini/qalo-scan.png)
 
@@ -70,7 +70,7 @@ QALO Lab+ non ha ancora i certificati di Apple e Microsoft, quindi **al primo av
 - I plug-in audio di sistema (Audio Units) esistono solo su Mac.
 - Su Windows, subito dopo l'invio da QALO Scan, la pagina Mapping può mostrare solo una parte delle zone. Riaprendo il progetto ci sono tutte.<!--DA-CONFERMARE windows-zone-->
 - Lo Stream Deck funziona se il programma di Elgato è chiuso.
-- QALO Spotify non è disponibile per Linux né per i PC Windows con processore ARM.<!--DA-CONFERMARE linux-limiti-->
+- QALO Spotify non funziona sui PC Windows con processore ARM. Su Linux non è ancora stato provato con Spotify vero.<!--DA-CONFERMARE linux-limiti-->
 
 Hai trovato un errore? [Scrivilo nelle segnalazioni](../../issues): indica computer, versione del sistema e che cosa stavi facendo.
 
