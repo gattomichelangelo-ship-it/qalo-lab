@@ -4,6 +4,8 @@ Su Windows e Linux usa **Ctrl** dove qui è scritto **Cmd**.
 
 ## La scaletta
 
+![La scaletta](../immagini/scaletta.gif)
+
 1. Trascina i file audio, video o immagini nella lista, oppure premi **Aggiungi file**.
 2. Mettili in ordine trascinando le righe.
 3. Premi **Spazio** o **GO**: parte la prossima cue, quella con la freccia gialla.

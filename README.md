@@ -7,12 +7,10 @@ Per Mac con chip Apple, Windows e Linux. In italiano, gratuito.</p>
 <a href="../../releases/download/v0.3.5/QALO-Lab-0.3.5-Mac.dmg"><b>⬇ Scarica per Mac (.dmg)</b></a> &nbsp;·&nbsp;
 <a href="../../releases/download/v0.3.5/QALO-Lab-0.3.5-Windows.zip"><b>⬇ Scarica per Windows (.zip)</b></a> &nbsp;·&nbsp;
 <a href="../../releases/download/v0.3.5/QALO-Lab-0.3.5-Linux.deb"><b>⬇ Scarica per Linux (.deb)</b></a><br>
-<a href="../../releases/download/v0.3.5/QALO-Lab-0.3-novita.mp4"><b>▶ Guarda il video</b></a>
+<a href="../../releases/download/v0.3.5/QALO-Lab-0.3-novita.mp4"><b>▶ Guarda il video</b></a> (la facciata è simulata)
 </p>
 
-[![Anteprima del video](immagini/anteprima.gif)](../../releases/download/v0.3.5/QALO-Lab-0.3-novita.mp4)
-
-*La facciata del video è simulata al computer.*
+![La scaletta di QALO Lab+: ogni GO lancia la cue successiva](immagini/scaletta.gif)
 
 ## Che cosa fa
 
@@ -27,9 +25,9 @@ Per Mac con chip Apple, Windows e Linux. In italiano, gratuito.</p>
 - **Progetti da passare ai colleghi.** Uno zip contiene la scaletta con tutti i suoi file.
 - **Plug-in audio di sistema** (Audio Units), solo su Mac.
 
-| Scaletta | Multitraccia |
+| Volumi uniformi | Multitraccia |
 |---|---|
-| ![Finestra principale](immagini/finestra-principale.png) | ![Tracce](immagini/multitraccia.png) |
+| ![Normalizzazione dei volumi](immagini/volumi.png) | ![Tracce](immagini/multitraccia.png) |
 | **Video mapping** | **Stream Deck (simulato)** |
 | ![Video mapping](immagini/video-mapping.png) | ![Stream Deck](immagini/stream-deck.png) |
 
