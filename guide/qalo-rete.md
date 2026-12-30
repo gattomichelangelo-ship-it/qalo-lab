@@ -37,9 +37,7 @@ La pausa ferma l'immagine e toglie l'audio. Se la sorgente si spegne, QALO avvis
 
 Per avere un segnale di prova usa gli strumenti gratuiti su [ndi.video/tools](https://ndi.video/tools).
 
-<!--DA-CONFERMARE prove-rete-->
-Finora QALO Rete è stato provato su Mac e su Ubuntu 24.04 in una macchina virtuale, con segnali creati sullo stesso computer. Prima di un evento provalo con i tuoi trasmettitori e la tua rete.
-<!--/DA-CONFERMARE-->
+Su Mac QALO Rete è stato provato con una telecamera esterna collegata in rete. Su Linux è stato provato in un ambiente virtuale, con segnali creati sullo stesso computer. Su un PC Windows non è ancora stato provato: controllalo prima di un evento.
 
 ---
 
