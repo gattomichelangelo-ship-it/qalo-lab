@@ -33,7 +33,7 @@ Per Mac con chip Apple, Windows a 64 bit e, per la prima volta, Linux. Riunisce 
 **Video mapping**
 - I nomi delle zone non si sovrappongono più
 - Ogni maschera si carica una volta sola
-- Su Windows, dopo l'invio da QALO Scan, compaiono subito tutte le zone
+- Su Windows, dopo l'invio da QALO Scan, compaiono tutte le zone senza riaprire il progetto
 - Un disco di rete fermo non blocca più le altre maschere
 
 **Correzioni**
