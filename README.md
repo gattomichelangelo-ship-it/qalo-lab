@@ -68,7 +68,6 @@ QALO Lab+ non ha ancora i certificati di Apple e Microsoft, quindi **al primo av
 ## Limiti noti della 0.3.5
 
 - I plug-in audio di sistema (Audio Units) esistono solo su Mac.
-- Su Windows, subito dopo l'invio da QALO Scan, la pagina Mapping può mostrare solo una parte delle zone. Riaprendo il progetto ci sono tutte.<!--DA-CONFERMARE windows-zone-->
 - Lo Stream Deck funziona se il programma di Elgato è chiuso.
 - QALO Spotify non funziona sui PC Windows con processore ARM. Su Linux non è ancora stato provato con Spotify vero.
 - La versione Linux è la prima e finora è stata provata solo in un ambiente virtuale: [i dettagli](INSTALLAZIONE.md#linux). Con Wayland finestre e schermi dal vivo possono non comparire.

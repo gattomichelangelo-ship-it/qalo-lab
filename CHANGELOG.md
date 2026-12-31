@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.3.5 (30 dicembre 2026)
+## 0.3.5 (31 dicembre 2026)
 
 Per Mac con chip Apple, Windows a 64 bit e, per la prima volta, Linux. Riunisce le novità delle versioni 0.3.3 e 0.3.4, che non sono state pubblicate qui.
 
@@ -33,6 +33,7 @@ Per Mac con chip Apple, Windows a 64 bit e, per la prima volta, Linux. Riunisce 
 **Video mapping**
 - I nomi delle zone non si sovrappongono più
 - Ogni maschera si carica una volta sola
+- Su Windows, dopo l'invio da QALO Scan, compaiono subito tutte le zone
 - Un disco di rete fermo non blocca più le altre maschere
 
 **Correzioni**
